@@ -1,0 +1,5 @@
+[20-Jul-2025 20:29:12 Europe/Berlin] PHP Warning:  Undefined variable $pdo in C:\xampp-new\htdocs\pole-s-project\backend\register.php on line 103
+[20-Jul-2025 20:29:12 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in C:\xampp-new\htdocs\pole-s-project\backend\register.php:103
+Stack trace:
+#0 {main}
+  thrown in C:\xampp-new\htdocs\pole-s-project\backend\register.php on line 103
